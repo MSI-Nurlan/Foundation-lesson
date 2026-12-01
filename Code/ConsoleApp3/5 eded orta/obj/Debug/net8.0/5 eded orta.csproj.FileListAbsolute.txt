@@ -1,0 +1,14 @@
+C:\Code\ConsoleApp3\5 eded orta\bin\Debug\net8.0\5 eded orta.exe
+C:\Code\ConsoleApp3\5 eded orta\bin\Debug\net8.0\5 eded orta.deps.json
+C:\Code\ConsoleApp3\5 eded orta\bin\Debug\net8.0\5 eded orta.runtimeconfig.json
+C:\Code\ConsoleApp3\5 eded orta\bin\Debug\net8.0\5 eded orta.dll
+C:\Code\ConsoleApp3\5 eded orta\bin\Debug\net8.0\5 eded orta.pdb
+C:\Code\ConsoleApp3\5 eded orta\obj\Debug\net8.0\5 eded orta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Code\ConsoleApp3\5 eded orta\obj\Debug\net8.0\5 eded orta.AssemblyInfoInputs.cache
+C:\Code\ConsoleApp3\5 eded orta\obj\Debug\net8.0\5 eded orta.AssemblyInfo.cs
+C:\Code\ConsoleApp3\5 eded orta\obj\Debug\net8.0\5 eded orta.csproj.CoreCompileInputs.cache
+C:\Code\ConsoleApp3\5 eded orta\obj\Debug\net8.0\5 eded orta.dll
+C:\Code\ConsoleApp3\5 eded orta\obj\Debug\net8.0\refint\5 eded orta.dll
+C:\Code\ConsoleApp3\5 eded orta\obj\Debug\net8.0\5 eded orta.pdb
+C:\Code\ConsoleApp3\5 eded orta\obj\Debug\net8.0\5 eded orta.genruntimeconfig.cache
+C:\Code\ConsoleApp3\5 eded orta\obj\Debug\net8.0\ref\5 eded orta.dll

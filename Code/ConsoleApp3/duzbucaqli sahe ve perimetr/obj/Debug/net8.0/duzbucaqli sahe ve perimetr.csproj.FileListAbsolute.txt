@@ -1,0 +1,14 @@
+C:\Code\ConsoleApp3\duzbucaqli sahe ve perimetr\bin\Debug\net8.0\duzbucaqli sahe ve perimetr.exe
+C:\Code\ConsoleApp3\duzbucaqli sahe ve perimetr\bin\Debug\net8.0\duzbucaqli sahe ve perimetr.deps.json
+C:\Code\ConsoleApp3\duzbucaqli sahe ve perimetr\bin\Debug\net8.0\duzbucaqli sahe ve perimetr.runtimeconfig.json
+C:\Code\ConsoleApp3\duzbucaqli sahe ve perimetr\bin\Debug\net8.0\duzbucaqli sahe ve perimetr.dll
+C:\Code\ConsoleApp3\duzbucaqli sahe ve perimetr\bin\Debug\net8.0\duzbucaqli sahe ve perimetr.pdb
+C:\Code\ConsoleApp3\duzbucaqli sahe ve perimetr\obj\Debug\net8.0\duzbucaqli sahe ve perimetr.GeneratedMSBuildEditorConfig.editorconfig
+C:\Code\ConsoleApp3\duzbucaqli sahe ve perimetr\obj\Debug\net8.0\duzbucaqli sahe ve perimetr.AssemblyInfoInputs.cache
+C:\Code\ConsoleApp3\duzbucaqli sahe ve perimetr\obj\Debug\net8.0\duzbucaqli sahe ve perimetr.AssemblyInfo.cs
+C:\Code\ConsoleApp3\duzbucaqli sahe ve perimetr\obj\Debug\net8.0\duzbucaqli sahe ve perimetr.csproj.CoreCompileInputs.cache
+C:\Code\ConsoleApp3\duzbucaqli sahe ve perimetr\obj\Debug\net8.0\duzbucaqli sahe ve perimetr.dll
+C:\Code\ConsoleApp3\duzbucaqli sahe ve perimetr\obj\Debug\net8.0\refint\duzbucaqli sahe ve perimetr.dll
+C:\Code\ConsoleApp3\duzbucaqli sahe ve perimetr\obj\Debug\net8.0\duzbucaqli sahe ve perimetr.pdb
+C:\Code\ConsoleApp3\duzbucaqli sahe ve perimetr\obj\Debug\net8.0\duzbucaqli sahe ve perimetr.genruntimeconfig.cache
+C:\Code\ConsoleApp3\duzbucaqli sahe ve perimetr\obj\Debug\net8.0\ref\duzbucaqli sahe ve perimetr.dll

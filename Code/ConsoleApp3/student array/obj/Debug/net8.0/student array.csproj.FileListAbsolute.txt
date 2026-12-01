@@ -1,0 +1,14 @@
+C:\Code\ConsoleApp3\student array\obj\Debug\net8.0\student array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Code\ConsoleApp3\student array\obj\Debug\net8.0\student array.AssemblyInfoInputs.cache
+C:\Code\ConsoleApp3\student array\obj\Debug\net8.0\student array.AssemblyInfo.cs
+C:\Code\ConsoleApp3\student array\obj\Debug\net8.0\student array.csproj.CoreCompileInputs.cache
+C:\Code\ConsoleApp3\student array\bin\Debug\net8.0\student array.exe
+C:\Code\ConsoleApp3\student array\bin\Debug\net8.0\student array.deps.json
+C:\Code\ConsoleApp3\student array\bin\Debug\net8.0\student array.runtimeconfig.json
+C:\Code\ConsoleApp3\student array\bin\Debug\net8.0\student array.dll
+C:\Code\ConsoleApp3\student array\bin\Debug\net8.0\student array.pdb
+C:\Code\ConsoleApp3\student array\obj\Debug\net8.0\student array.dll
+C:\Code\ConsoleApp3\student array\obj\Debug\net8.0\refint\student array.dll
+C:\Code\ConsoleApp3\student array\obj\Debug\net8.0\student array.pdb
+C:\Code\ConsoleApp3\student array\obj\Debug\net8.0\student array.genruntimeconfig.cache
+C:\Code\ConsoleApp3\student array\obj\Debug\net8.0\ref\student array.dll

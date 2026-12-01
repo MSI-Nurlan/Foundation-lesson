@@ -1,0 +1,14 @@
+C:\Code\ConsoleApp3\student class\obj\Debug\net8.0\student class.GeneratedMSBuildEditorConfig.editorconfig
+C:\Code\ConsoleApp3\student class\obj\Debug\net8.0\student class.AssemblyInfoInputs.cache
+C:\Code\ConsoleApp3\student class\obj\Debug\net8.0\student class.AssemblyInfo.cs
+C:\Code\ConsoleApp3\student class\obj\Debug\net8.0\student class.csproj.CoreCompileInputs.cache
+C:\Code\ConsoleApp3\student class\bin\Debug\net8.0\student class.exe
+C:\Code\ConsoleApp3\student class\bin\Debug\net8.0\student class.deps.json
+C:\Code\ConsoleApp3\student class\bin\Debug\net8.0\student class.runtimeconfig.json
+C:\Code\ConsoleApp3\student class\bin\Debug\net8.0\student class.dll
+C:\Code\ConsoleApp3\student class\bin\Debug\net8.0\student class.pdb
+C:\Code\ConsoleApp3\student class\obj\Debug\net8.0\student class.dll
+C:\Code\ConsoleApp3\student class\obj\Debug\net8.0\refint\student class.dll
+C:\Code\ConsoleApp3\student class\obj\Debug\net8.0\student class.pdb
+C:\Code\ConsoleApp3\student class\obj\Debug\net8.0\student class.genruntimeconfig.cache
+C:\Code\ConsoleApp3\student class\obj\Debug\net8.0\ref\student class.dll

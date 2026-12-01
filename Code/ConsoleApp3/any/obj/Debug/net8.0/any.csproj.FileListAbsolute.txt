@@ -1,0 +1,4 @@
+C:\Code\ConsoleApp3\any\obj\Debug\net8.0\any.GeneratedMSBuildEditorConfig.editorconfig
+C:\Code\ConsoleApp3\any\obj\Debug\net8.0\any.AssemblyInfoInputs.cache
+C:\Code\ConsoleApp3\any\obj\Debug\net8.0\any.AssemblyInfo.cs
+C:\Code\ConsoleApp3\any\obj\Debug\net8.0\any.csproj.CoreCompileInputs.cache
